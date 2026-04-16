@@ -1,0 +1,6 @@
+python3 new_main.py \
+  --frames_dir ../../datasets/img1 \
+  --model ../yolov8x.pt \
+  --fps 17 \
+  --out_dir hotspot_results \
+  --save_visualizations
